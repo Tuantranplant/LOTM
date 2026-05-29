@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Thái Anh Tuấn - Portfolio</title>
+    <meta name="description" content="Portfolio của Trần Thái Anh Tuấn, Giáo viên Tiếng Anh với kinh nghiệm giảng dạy TOEIC & IELTS.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome cho Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Lord of the Mysteries Book Loader -->
+    <div id="lotm-book-loader">
+        <div class="book-cover-flip">
+            <div class="cover-front">
+                <!-- Using uploaded image as background -->
+            </div>
+            <div class="cover-back"></div>
+        </div>
+    </div>
+
+    <!-- Fog Animation Background -->
+    <div class="fog-container">
+        <div class="fog-img fog-img-1"></div>
+        <div class="fog-img fog-img-2"></div>
+        <div class="fog-img fog-img-3"></div>
+        <div class="fog-img fog-img-4"></div>
+    </div>
+    
+    <!-- Interactive Gray Fog Canvas -->
+    <canvas id="fog-canvas"></canvas>
+
+    <!-- Thanh điều hướng - Victorian Telescope -->
+    <nav id="navbar">
+        <!-- Gear decorations -->
+        <div class="nav-gear nav-gear-left">
+            <div class="gear gear-l1">&#9881;</div>
+            <div class="gear gear-l2">&#9881;</div>
+        </div>
+        <div class="nav-gear nav-gear-right">
+            <div class="gear gear-r1">&#9881;</div>
+            <div class="gear gear-r2">&#9881;</div>
+        </div>
+
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-seal">&#10022;</span>
+                T.T.A. Tu&#7845;n
+                <span class="logo-seal">&#10022;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">V&#7873; T&#244;i</a></li>
+                <li><a href="#skills">K&#7929; N&#259;ng</a></li>
+                <li><a href="#experience">Kinh Nghi&#7879;m</a></li>
+                <li><a href="#education">H&#7885;c V&#7845;n &amp; Ch&#7913;ng Ch&#7881;</a></li>
+                <li><a href="#contact">Li&#234;n H&#7879;</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <!-- Ritual Rune Canvas -->
+        <canvas id="ritual-canvas"></canvas>
+
+        <div class="hero-container">
+            <div class="hero-content fade-in" id="hero-title-container">
+                <p class="greeting">Xin chào, tôi là</p>
+                <h1 class="name" id="ritual-name">
+                    <span class="name-char" style="--i:0">T</span><span class="name-char" style="--i:1">r</span><span class="name-char" style="--i:2">ầ</span><span class="name-char" style="--i:3">n</span><span class="name-char" style="--i:4">&nbsp;</span><span class="name-char" style="--i:5">T</span><span class="name-char" style="--i:6">h</span><span class="name-char" style="--i:7">á</span><span class="name-char" style="--i:8">i</span><span class="name-char" style="--i:9">&nbsp;</span><span class="name-char" style="--i:10">A</span><span class="name-char" style="--i:11">n</span><span class="name-char" style="--i:12">h</span><span class="name-char" style="--i:13">&nbsp;</span><span class="name-char" style="--i:14">T</span><span class="name-char" style="--i:15">u</span><span class="name-char" style="--i:16">ấ</span><span class="name-char" style="--i:17">n</span>
+                </h1>
+                <h2 class="title">Giáo Viên Tiếng Anh <span class="highlight">Chuyên Nghiệp</span></h2>
+                <p class="sequence-badge" id="sequence-badge">
+                    <span class="seq-prefix">✦ Danh Hiệu:</span>
+                    <span class="seq-title roselle-text" data-original="Kẻ Khờ Cấp 0 · Người Quan Sát Sương Mù">Kẻ Khờ Cấp 0 · Người Quan Sát Sương Mù</span>
+                </p>
+                <p class="summary">Đồng hành cùng học viên chinh phục TOEIC &amp; IELTS với phương pháp giảng dạy truyền cảm hứng.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Liên Hệ Ngay</a>
+                    <a href="#experience" class="btn btn-secondary">Xem Kinh Nghiệm</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in delay-1">
+                <div class="image-wrapper">
+                    <img src="avatar.jpg" alt="Trần Thái Anh Tuấn" style="object-fit: cover; object-position: top;">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Về Tôi Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Về Bản Thân</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <p class="roselle-text" data-original="Là Giáo viên tiếng Anh với hơn 5 năm kinh nghiệm trong giảng dạy, thiết kế bài giảng, chấm bài và đánh giá năng lực học viên, tôi đã đồng hành cùng 500+ học viên trong hành trình ôn luyện TOEIC và IELTS. Tôi luôn đặt tâm huyết vào từng bài giảng, với mục tiêu không chỉ truyền đạt kiến thức mà còn truyền cảm hứng học tập.">Là Giáo viên tiếng Anh với hơn 5 năm kinh nghiệm trong giảng dạy, thiết kế bài giảng, chấm bài và đánh giá năng lực học viên, tôi đã đồng hành cùng 500+ học viên trong hành trình ôn luyện TOEIC và IELTS. Tôi luôn đặt tâm huyết vào từng bài giảng, với mục tiêu không chỉ truyền đạt kiến thức mà còn truyền cảm hứng học tập.</p>
+                    <p class="roselle-text" data-original="Tôi mong muốn áp dụng chuyên môn, hỗ trợ học viên chinh phục ngôn ngữ, đồng thời nâng cao chất lượng đào tạo tại tổ chức giáo dục chuyên nghiệp.">Tôi mong muốn áp dụng chuyên môn, hỗ trợ học viên chinh phục ngôn ngữ, đồng thời nâng cao chất lượng đào tạo tại tổ chức giáo dục chuyên nghiệp.</p>
+                    
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <span class="label">Ngày sinh:</span>
+                                <span class="value">05/10/2006</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="label">Địa chỉ:</span>
+                                <span class="value">Vinh, Nghệ An</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <span class="label">Sở thích:</span>
+                                <span class="value">Đọc sách, Xem phim</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kỹ Năng Section -->
+    <section id="skills" class="skills section bg-light">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Kỹ Năng Chuyên Môn</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="tarot-grid">
+                <!-- Tarot Card 1 -->
+                <div class="tarot-card fade-in" onclick="this.classList.toggle('flipped')">
+                    <div class="tarot-inner">
+                        <div class="tarot-front tarot-symbol-1">
+                            <div class="tarot-border"></div>
+                        </div>
+                        <div class="tarot-back">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h3 class="roselle-text" data-original="Giảng dạy TOEIC & IELTS">Giảng dạy TOEIC & IELTS</h3>
+                            <p class="roselle-text" data-original="Truyền đạt nền tảng và chiến thuật hiệu quả.">Truyền đạt nền tảng và chiến thuật hiệu quả.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarot Card 2 -->
+                <div class="tarot-card fade-in delay-1" onclick="this.classList.toggle('flipped')">
+                    <div class="tarot-inner">
+                        <div class="tarot-front tarot-symbol-2">
+                            <div class="tarot-border"></div>
+                        </div>
+                        <div class="tarot-back">
+                            <i class="fas fa-book-open"></i>
+                            <h3 class="roselle-text" data-original="Thiết kế Giáo án">Thiết kế Giáo án</h3>
+                            <p class="roselle-text" data-original="Biên soạn tài liệu, syllabus bám sát mục tiêu.">Biên soạn tài liệu, syllabus bám sát mục tiêu.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarot Card 3 -->
+                <div class="tarot-card fade-in delay-2" onclick="this.classList.toggle('flipped')">
+                    <div class="tarot-inner">
+                        <div class="tarot-front tarot-symbol-3">
+                            <div class="tarot-border"></div>
+                        </div>
+                        <div class="tarot-back">
+                            <i class="fas fa-users-cog"></i>
+                            <h3 class="roselle-text" data-original="Quản lý Lớp học">Quản lý Lớp học</h3>
+                            <p class="roselle-text" data-original="Tương tác đa chiều, đánh giá năng lực học viên.">Tương tác đa chiều, đánh giá năng lực học viên.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarot Card 4 -->
+                <div class="tarot-card fade-in delay-3" onclick="this.classList.toggle('flipped')">
+                    <div class="tarot-inner">
+                        <div class="tarot-front tarot-symbol-4">
+                            <div class="tarot-border"></div>
+                        </div>
+                        <div class="tarot-back">
+                            <i class="fas fa-comments"></i>
+                            <h3 class="roselle-text" data-original="Giao tiếp & Thuyết trình">Giao tiếp & Thuyết trình</h3>
+                            <p class="roselle-text" data-original="Truyền đạt rõ ràng, dễ hiểu, cực kỳ chuyên nghiệp.">Truyền đạt rõ ràng, dễ hiểu, cực kỳ chuyên nghiệp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="tarot-instruction fade-in delay-3" style="text-align: center; margin-top: 2rem; color: var(--gold); font-family: var(--font-heading); font-size: 1.2rem; text-shadow: 0 0 10px rgba(220,177,100,0.5);">
+                <i class="fas fa-hand-sparkles"></i> Lật bài để xem Vận Mệnh (Kỹ năng)
+            </p>
+        </div>
+    </section>
+
+    <!-- Mysticism Game Section -->
+    <section id="mysticism-game" class="mysticism-game section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Góc Bói Toán Sương Mù</h2>
+                <div class="underline"></div>
+            </div>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;" class="fade-in">
+                Hãy thành tâm cầu nguyện Tôn danh Kẻ Khờ và chọn một lá bài Tarot để nhận thông điệp dành cho bạn.
+            </p>
+            <div class="game-container fade-in delay-1">
+                <div class="tarot-grid game-grid">
+                    <!-- Game Card 1 -->
+                    <div class="tarot-card game-card" onclick="drawFortune(this)">
+                        <div class="tarot-inner">
+                            <div class="tarot-front tarot-symbol-5">
+                                <div class="tarot-border"></div>
+                            </div>
+                            <div class="tarot-back game-fortune">
+                                <h3 class="fortune-title">...</h3>
+                                <p class="fortune-desc">...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game Card 2 -->
+                    <div class="tarot-card game-card" onclick="drawFortune(this)">
+                        <div class="tarot-inner">
+                            <div class="tarot-front tarot-symbol-6">
+                                <div class="tarot-border"></div>
+                            </div>
+                            <div class="tarot-back game-fortune">
+                                <h3 class="fortune-title">...</h3>
+                                <p class="fortune-desc">...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game Card 3 -->
+                    <div class="tarot-card game-card" onclick="drawFortune(this)">
+                        <div class="tarot-inner">
+                            <div class="tarot-front tarot-symbol-7">
+                                <div class="tarot-border"></div>
+                            </div>
+                            <div class="tarot-back game-fortune">
+                                <h3 class="fortune-title">...</h3>
+                                <p class="fortune-desc">...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-result" id="gameResult" style="display: none; text-align: center; margin-top: 2rem;">
+                    <h3 style="color: var(--gold); font-family: var(--font-heading); font-size: 1.8rem; text-shadow: 0 0 10px rgba(220,177,100,0.8);" id="resultTitle">Tiên tri</h3>
+                    <p style="color: var(--text-light); font-size: 1.1rem; max-width: 600px; margin: 10px auto;" id="resultDesc"></p>
+                    <button class="btn btn-primary" style="margin-top: 15px;" onclick="resetGame()">Rút Lại Lần Nữa</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinh Nghiệm Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Kinh Nghiệm Làm Việc</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="star-nodes-wrapper fade-in" id="starNodesWrapper">
+                <!-- Constellation SVG Canvas (Populated by JS) -->
+                <svg id="constellation-canvas" width="100%" height="100%" style="position: absolute; top: 0; left: 0; z-index: 0; pointer-events: none;">
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                    <g id="base-lines-group" stroke="var(--accent-color)" stroke-width="1.5" opacity="0.4"></g>
+                    <g id="energy-lines-group" stroke="var(--accent-color)" stroke-width="2" filter="url(#glow)"></g>
+                </svg>
+                
+                <!-- Minor Stars will be injected here by JS -->
+
+                <!-- Main Experience Nodes -->
+                <div class="star-node-container" id="node-hjs">
+                    <div class="star-node" onclick="openExpModal('hjs')">
+                        <div class="star-node-symbol"></div>
+                    </div>
+                    <span class="star-label">Giáo Viên Tiếng Anh</span>
+                </div>
+                <div class="star-node-container" id="node-yjh">
+                    <div class="star-node" onclick="openExpModal('yjh')">
+                        <div class="star-node-symbol"></div>
+                    </div>
+                    <span class="star-label">Gia Sư Dạy Kèm</span>
+                </div>
+                <div class="star-node-container" id="node-future">
+                    <div class="star-node" onclick="openExpModal('future')">
+                        <div class="star-node-symbol"></div>
+                    </div>
+                    <span class="star-label">Cơ Hội Mới</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Học Vấn & Chứng Chỉ -->
+    <section id="education" class="education section bg-light">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Học Vấn & Chứng Chỉ</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="edu-cert-container">
+                <div class="edu-column fade-in">
+                    <h3><i class="fas fa-graduation-cap"></i> Học Vấn</h3>
+                    <div class="card">
+                        <h4 class="roselle-text" data-original="Đại Học">Đại Học</h4>
+                        <p class="major roselle-text" data-original="Chuyên ngành Kinh Tế Quốc Tế">Chuyên ngành Kinh Tế Quốc Tế</p>
+                        <p class="desc roselle-text" data-original="Trang bị tư duy logic, nền tảng phân tích tốt hỗ trợ cho việc hệ thống hóa kiến thức tiếng Anh.">Trang bị tư duy logic, nền tảng phân tích tốt hỗ trợ cho việc hệ thống hóa kiến thức tiếng Anh.</p>
+                        
+                        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 15px 0;">
+                        
+                        <h4 class="roselle-text" data-original="THPT Chuyên Phan Bội Châu">THPT Chuyên Phan Bội Châu</h4>
+                        <p class="major roselle-text" data-original="Lớp Chuyên Tiếng Anh">Lớp Chuyên Tiếng Anh</p>
+                        <p class="desc roselle-text" data-original="Môi trường học tập chuyên sâu, rèn luyện kỹ năng từ sớm.">Môi trường học tập chuyên sâu, rèn luyện kỹ năng từ sớm.</p>
+                    </div>
+                </div>
+                
+                <div class="cert-column fade-in delay-1">
+                    <h3><i class="fas fa-flask"></i> Đặc Tính Phi Phàm & Vật Phong Ấn</h3>
+                    <div class="card potion-board">
+                        <div class="potion-item">
+                            <div class="potion-icon"><i class="fas fa-medal" style="color: #FFD700;"></i></div>
+                            <div class="potion-info">
+                                <h4 class="roselle-text" data-original="Vật Phẩm Ma Thuật: Giải Nhì HSG Tỉnh">Vật Phẩm Ma Thuật: Giải Nhì HSG Tỉnh</h4>
+                                <p class="roselle-text" data-original="Môn Tiếng Anh cấp tỉnh Nghệ An.">Môn Tiếng Anh cấp tỉnh Nghệ An.</p>
+                                <span class="potion-year">Năm thu thập: Trung học</span>
+                            </div>
+                        </div>
+                        <div class="potion-item">
+                            <div class="potion-icon"><i class="fas fa-vial" style="color: #4CAF50;"></i></div>
+                            <div class="potion-info">
+                                <h4 class="roselle-text" data-original="Ma Dược Danh Sách 8: IELTS 8.0">Ma Dược Danh Sách 8: IELTS 8.0</h4>
+                                <p class="roselle-text" data-original="Đặc tính chính: Năng lực ngôn ngữ quốc tế tuyệt đối.">Đặc tính chính: Năng lực ngôn ngữ quốc tế tuyệt đối.</p>
+                                <span class="potion-year">Năm thu thập: 2022</span>
+                            </div>
+                        </div>
+                        <div class="potion-item">
+                            <div class="potion-icon"><i class="fas fa-vial" style="color: #9C27B0;"></i></div>
+                            <div class="potion-info">
+                                <h4 class="roselle-text" data-original="Ma Dược Kẻ Huyễn Hoặc: Thuyết Trình">Ma Dược Kẻ Huyễn Hoặc: Thuyết Trình</h4>
+                                <p class="roselle-text" data-original="Năng lực: Thuyết phục và thu hút đám đông (Khóa học PTI).">Năng lực: Thuyết phục và thu hút đám đông (Khóa học PTI).</p>
+                                <span class="potion-year">Năm thu thập: 2021</span>
+                            </div>
+                        </div>
+                        <div class="potion-item highlight-potion">
+                            <div class="potion-icon"><i class="fas fa-gem" style="color: #ff0033;"></i></div>
+                            <div class="potion-info">
+                                <h4 class="roselle-text" data-original="Vật Phong Ấn Cấp 1: Cúp Xuất Sắc Q4/2021">Vật Phong Ấn Cấp 1: Cúp Xuất Sắc Q4/2021</h4>
+                                <p class="roselle-text" data-original="Tác dụng phụ: Gây ấn tượng mạnh với nhà tuyển dụng.">Tác dụng phụ: Gây ấn tượng mạnh với nhà tuyển dụng.</p>
+                                <span class="potion-year">Năm thu thập: 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hoạt động Section -->
+    <!-- Bảng Ủy Thác (Hoạt Động Ngoại Khóa) -->
+    <section id="activities" class="activities section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Bảng Ủy Thác Của Hội Tarot</h2>
+                <div class="underline"></div>
+            </div>
+            <p class="mission-desc fade-in">"Những nhiệm vụ được giao phó trong bóng tối, nơi mà Kẻ Khờ dõi theo từng bước đi của bạn."</p>
+            
+            <div class="mission-board fade-in">
+                <!-- Mission 1 -->
+                <div class="mission-paper">
+                    <div class="mission-pin"></div>
+                    <div class="mission-header">
+                        <span class="mission-date">Thời hạn: 03/2022 - 06/2022</span>
+                        <h3 class="mission-title">Nhiệm vụ: CLB Hỗ trợ luyện thi IELTS online</h3>
+                    </div>
+                    <div class="mission-body">
+                        <h4 class="mission-role roselle-text" data-original="Danh tính: Cộng tác viên học thuật">Danh tính: Cộng tác viên học thuật</h4>
+                        <p class="mission-detail roselle-text" data-original="Soạn đề thi thử và chữa bài viết Writing Task 2 cho hơn 50 học viên trong nhóm.">"Soạn đề thi thử và chữa bài viết Writing Task 2 cho hơn 50 học viên trong nhóm."</p>
+                    </div>
+                    <div class="mission-stamp">HOÀN THÀNH</div>
+                </div>
+
+                <!-- Mission 2 -->
+                <div class="mission-paper delayed">
+                    <div class="mission-pin"></div>
+                    <div class="mission-header">
+                        <span class="mission-date">Thời hạn: 12/2020</span>
+                        <h3 class="mission-title">Nhiệm vụ: Chương trình "English for Hope"</h3>
+                    </div>
+                    <div class="mission-body">
+                        <h4 class="mission-role roselle-text" data-original="Danh tính: Tình nguyện viên giảng dạy">Danh tính: Tình nguyện viên giảng dạy</h4>
+                        <p class="mission-detail roselle-text" data-original="Đã tham gia tổ chức quyên góp cho khu vực lân cận địa phương, gây quỹ hơn 10 triệu để ủng hộ 30 người nghèo.">"Đã tham gia tổ chức quyên góp cho khu vực lân cận địa phương, gây quỹ hơn 10 triệu để ủng hộ 30 người nghèo."</p>
+                    </div>
+                    <div class="mission-stamp">HOÀN THÀNH</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Liên Hệ Section -->
+    <section id="contact" class="contact section text-white" style="background: transparent;">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Cầu Nguyện Kẻ Khờ</h2>
+                <div class="underline white" style="background-color: #ff0033;"></div>
+            </div>
+            <p class="contact-desc fade-in">Thành tâm dâng lên lời thỉnh cầu của bạn. Ngài Sương Mù Xám sẽ lắng nghe.</p>
+            
+            <form class="prayer-form fade-in" onsubmit="event.preventDefault(); alert('Lời cầu nguyện của bạn đã vang tới Sefirah Castle!');">
+                <div class="form-group">
+                    <label for="honorificName">Danh Xưng (Tên của bạn)</label>
+                    <input type="text" id="honorificName" placeholder="Kẻ lang thang trong màn đêm..." required>
+                </div>
+                <div class="form-group">
+                    <label for="sacrifice">Nguồn Gốc / Hiến Tế (Email của bạn)</label>
+                    <input type="email" id="sacrifice" placeholder="vidu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="prayerMsg">Lời Cầu Nguyện (Nội dung)</label>
+                    <textarea id="prayerMsg" rows="5" placeholder="Hỡi Kẻ Khờ vĩ đại..." required></textarea>
+                </div>
+                <button type="submit">TỤNG NIỆM</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer - The Gray Fog's Seal -->
+    <footer>
+        <div class="container">
+            <div class="footer-content lotm-footer">
+                <div class="nighthawk-oath roselle-text" data-original="Do as you please, but do no harm.">
+                    "Do as you please, but do no harm."
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-logo">T.T.A. Tuấn <span style="font-size: 0.8rem; opacity: 0.7;">| Sự ban phước của Sương Mù Xám</span></div>
+                    <div class="social-links gold-pounds">
+                        <a href="#" title="LinkedIn" class="gold-coin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" title="Facebook" class="gold-coin"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Experience Modal with Door of Light -->
+    <div class="exp-modal-overlay" id="expModal">
+        <div class="door-light-beam" id="doorLightBeam"></div>
+        <div class="door-panel door-left" id="doorLeft"></div>
+        <div class="door-panel door-right" id="doorRight"></div>
+        
+        <div class="exp-parchment-wrapper">
+            <button class="exp-close-btn" id="closeExpModal">&times;</button>
+            <div class="exp-parchment-content" id="expModalContent">
+                <!-- Content injected here -->
+            </div>
+        </div>
+    </div>
+
+    <button id="pathway-switch-btn" title="Switch Pathway Theme">
+        <i class="fas fa-stopwatch"></i>
+    </button>
+
+    <!-- Gramophone Audio Button -->
+    <button id="gramophone-btn" title="Listen to the ravings">
+        <i class="fas fa-compact-disc"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
